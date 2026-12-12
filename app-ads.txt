@@ -1,0 +1,4 @@
+# AdMob authorised sellers for PrivAI apps.
+# Replace pub-XXXXXXXXXXXXXXXX with your AdMob publisher id
+# (AdMob > Settings > Account information) and remove the "#":
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
